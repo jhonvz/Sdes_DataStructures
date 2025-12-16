@@ -1,0 +1,7 @@
+﻿  sdes_.cpp
+C:\Users\velas\source\repos\sdes_\sdes_\sdes_.cpp(26,46): warning C4267: '=': conversión de 'size_t' a '_Ty'; posible pérdida de datos
+C:\Users\velas\source\repos\sdes_\sdes_\sdes_.cpp(26,46): warning C4267:         with
+C:\Users\velas\source\repos\sdes_\sdes_\sdes_.cpp(26,46): warning C4267:         [
+C:\Users\velas\source\repos\sdes_\sdes_\sdes_.cpp(26,46): warning C4267:             _Ty=int
+C:\Users\velas\source\repos\sdes_\sdes_\sdes_.cpp(26,46): warning C4267:         ]
+  sdes_.vcxproj -> C:\Users\velas\source\repos\sdes_\sdes_\x64\Debug\sdes_.exe
